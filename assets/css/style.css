@@ -59,7 +59,42 @@ html {
     }
 }
 
+.gridContainerSmall {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    gap: 20px;
+    max-width: 2550px;
+    margin: 20px auto;
+    width: 100%;
+    box-sizing: border-box;
+    justify-content: center; 
+    align-items: start;
+}
+
+@media (max-width: 2580px) {
+    .gridContainerSmall {
+        grid-template-columns: 1fr 1fr 1fr;
+        max-width: 1700px;
+    }
+}
+
+@media (max-width: 1720px) {
+    .gridContainerSmall {
+        grid-template-columns: 1fr 1fr;
+        max-width: 850px;
+    }
+}
+
 .gridItem {
+    background: var(--windowBg);
+    border: 3px solid var(--windowBorder);
+    border-radius: 10px;
+    padding: 15px;
+    box-sizing: border-box;
+    width: 100%;
+}
+
+.gridItemSmall {
     background: var(--windowBg);
     border: 3px solid var(--windowBorder);
     border-radius: 10px;
@@ -72,6 +107,8 @@ html {
     width: 500px;
     margin-top: 10px;
     margin-bottom: 10px;
+    margin-left: auto;
+    margin-right: auto;
 }
 
 .mainContentBig .window {
@@ -203,6 +240,11 @@ td img {
 
 td details {
     padding-bottom: 10px;
+}
+
+h4 {
+    margin-top: -10px;
+    margin-bottom: -5px;
 }
 
 a:link {
