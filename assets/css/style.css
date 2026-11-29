@@ -131,6 +131,11 @@ html {
     vertical-align: middle;
 }
 
+.inlineHeader {
+    display: inline-block;
+    vertical-align: middle;
+}
+
 #containerTable td {
     vertical-align: top;
 }
